@@ -50,3 +50,13 @@ For *Designing for Agents — Zeno Rocha, Resend*, swyx chose three headlines fo
 “Your API has two users” hid the subject behind a riddle. “It picked you. Can it use you?” made the viewer decode both pronouns. In either case, use the recognizable term directly. A good demo can supply the visual or support the choice in the workshop without becoming extra text on the thumbnail.
 
 These are approved editorial choices. Watch-time results are a separate observation.
+
+## Grok Bot 1.0 workshop
+
+The original 11,000-PR, dedicated-VM, and skill-eval leads gave individual
+segments too much weight. The revised directions sold three episode-scale
+promises: the product deep dive, why bots work as a form factor for agents, and
+what work teams can hand off. The PR count, meeting demo and feedback-to-PR
+workflow earned those promises as evidence. The podcast cover used the plain
+product name, “Grok Bot 1.0.” “Bots Are Back” assumed an absence the episode
+never established.

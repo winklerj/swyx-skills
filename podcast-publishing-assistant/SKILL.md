@@ -12,7 +12,7 @@ in the existing episode record, not a second tracking system.
 
 Use `swyx-writing` for editorial copy, not verbatim transcripts or speaker labels.
 Route missing ASR to `transcribe-anything`, edits and annotations to
-`annotated-video-production`, and LS artwork to `latent-space-thumbnail-director`. Route every new thumbnail preview or variant through that skill and built-in `$imagegen`, including when an episode arrives with producer-supplied artwork. Reuse approved supplied art as-is when no change is requested.
+`annotated-video-production`, and LS artwork to `latent-space-thumbnail-director`. Route every new thumbnail preview or variant through that skill’s layered artwork workflow, including when an episode arrives with producer-supplied artwork. Reuse approved supplied art as-is when no change is requested.
 Prefer source audio; captions serve an explicitly requested rough pass. Anonymous
 ASR labels do not establish named identities. Publishing consumes the approved
 edit; it does not silently introduce editorial cuts.
@@ -26,7 +26,7 @@ segment. Apply the user's selection or delegated choice; do not reopen it on
 resume. Continue independent copy and chapter work while a choice is pending.
 
 For parallel packaging, start the thumbnail brainstorm alongside upload and copy.
-Follow the thumbnail director’s text workshop before ImageGen. Approval of the
+Follow the thumbnail director’s text workshop before artwork. Log verified YouTube tests and capture results before replacing any experiment using the thumbnail director’s test-history guide. Approval of the
 episode edit, upload, or overall package leaves the thumbnail angle open until
 swyx selects it or explicitly delegates that decision.
 

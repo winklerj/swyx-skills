@@ -1,0 +1,9 @@
+# Learn from past experiments
+
+Keep private analytics outside the skills repository. The shared local archive is `~/Work/latentspacedata/.artifacts/keep/thumbnail-tests`. Both installations use this one archive.
+
+1. Before a workshop, open the archive's `REPORT.md`. Compare the closest completed packages by series, topic, audience, guest count and visual treatment. Show which example informed the proposal and what remains uncertain. If no close result exists, label the idea a hypothesis. Keep editorial rejections separate from measured results.
+2. At verified launch, copy the tested exports to `art/` under unique filenames. Add a new JSON record in `tests/` following the archive README. Capture full titles, exact on-image hooks, thumbnail files, hypothesis, composition, logo placement, user feedback, video ID, test mode, start and evidence. Record thumbnail-only tests with the fixed title.
+3. During the next authorized Studio review, check unresolved tests. Save a dated snapshot of each prior reading in `history/` before updating its record. Capture the Studio report before any authorized replacement or deletion. Keep distinct runs separate even when a video ID repeats. Archive post-test corrections separately. A record never authorizes a live edit.
+4. Record reported watch-time shares, report status, declared winner or inconclusive outcome, dates and source. Leave unknown shares null. A default, leading interim share or current public thumbnail cannot establish a winner. Paired tests measure the package. Never infer isolated thumbnail lift, CTR or causation from watch-time share.
+5. Run `node report.ts` in the archive after each update and review the generated Markdown. Keep directional ideas separate from completed results. Revisit recurring patterns across comparable episodes before adopting a rule. No archive access? Say what evidence is missing and proceed with sourced editorial options.
